@@ -273,7 +273,7 @@
   <p class="eyebrow">iSave Shopping · Frugal Living</p>
   <h1>This Week's <em>Best Grocery Buys</em></h1>
   <p class="sub">A store-by-store comparison of the best protein, produce, beverage &amp; BOGO prices this week — so you know exactly where to shop before you go.</p>
-  <div class="updated-pill">📅 Deals valid <strong id="dateRange">Nov 25 – Dec 1, 2026</strong> · Updated weekly</div>
+  <div class="updated-pill">📅 Deals valid <strong id="dateRange">Dec 2 – 8, 2026</strong> · Updated weekly</div>
 </header>
 
 <div class="search-wrap">
@@ -331,7 +331,7 @@
 </main>
 
 <footer>
-  <p>Thanksgiving week is split: most stores’ prior ads run through Thu 11/26, and new ads start Fri 11/27 (Publix 11/27 – 12/2, Lidl 11/27 – 12/1, Aldi 11/25 – 12/1). Compiled from <a href="https://www.iheartpublix.com/2026/11/publix-ad-coupons-week-of-11-27-to-12-2-11-27-to-12-1-for-some/" target="_blank" rel="noopener">iHeartPublix</a>, <a href="https://www.lidl.com/c/offers-leaflets/s10092873" target="_blank" rel="noopener">Lidl</a>, <a href="https://www.aldireviewer.com/this-week-at-aldi-the-aldi-weekly-ad-for-november-25-2026/" target="_blank" rel="noopener">Aldi Reviewer</a>, <a href="https://www.weeklyad.io/food-lion" target="_blank" rel="noopener">WeeklyAd.io (Food Lion)</a>, <a href="https://feedmycart.com/en/countries/united-states/lowes-foods/" target="_blank" rel="noopener">FeedMyCart (Lowe’s Foods)</a>, and <a href="https://weeklyadhunters.com/piggly-wiggly-weekly-ad-sales/" target="_blank" rel="noopener">Weekly Ad Hunters (Piggly Wiggly)</a>. Items marked “verify” come from auto-generated deal lists. Prices and availability vary by location — always confirm at your local store.</p>
+  <p>Deals for the ad week of Dec 2 – 8, 2026 (Publix: Dec 3 – 9 in some areas), compiled from <a href="https://www.iheartpublix.com/2026/12/publix-super-deals-week-of-12-3-to-12-9-12-2-to-12-8-for-some/" target="_blank" rel="noopener">iHeartPublix</a>, <a href="https://www.aldireviewer.com/this-week-at-aldi-the-aldi-weekly-ad-for-december-2-2026/" target="_blank" rel="noopener">Aldi Reviewer</a>, and <a href="https://www.lidl.com/c/aw49-lidl-plus-deals/a10107997" target="_blank" rel="noopener">Lidl Plus deals</a>. Food Lion, Harris Teeter, Lowe’s Foods, and Piggly Wiggly weekly ads weren’t available through public sources at press time. Prices and availability vary by location — always confirm at your local store.</p>
   <p>&copy; 2026 iSave Shopping · <a href="index.html">Home</a> · <a href="isaveshoppingonline-52-ways-to-save.html">52 Ways to Save</a> · <a href="isaveshoppingonline-savings-websites.html">Popular Savings Websites</a> · <a href="isaveshoppingonline-seasonal-calendar.html">Seasonal Deal Calendar</a></p>
 </footer>
 
@@ -339,8 +339,7 @@
 // ============ DATA ============
 // Cross-store comparison: items on sale at 2+ stores this week
 const winners = [
-  { item:'Frozen turkey (last-minute, thru Thu 11/26)', cat:'protein', prices:{ 'Food Lion':'$0.39/lb (check purchase minimum)', 'Lowe’s Foods':'$0.27/lb (verify in app)', 'Lidl':'$1.69/lb fresh (Lidl Plus, thru 11/25)' }, winner:['Lowe’s Foods'] },
-  { item:'Soda 12-pack', cat:'beverage', prices:{ 'Publix':'7UP B2G2 $11.55 (net ≈$5.78)', 'Lidl':'Coke $5 ea when you buy 3 (Lidl Plus, thru 11/25)' }, winner:['Lidl'] },
+  { item:'Boneless chicken breast', cat:'protein', prices:{ 'Publix':'Just Bare 14–18oz BOGO $8.79 (net ≈$3.91/lb)', 'Lidl':'$2.49/lb family size (Lidl Plus)' }, winner:['Lidl'] },
 ];
 
 const stores = ['Publix','Food Lion','Harris Teeter','Lidl','Lowe’s Foods','Aldi','Piggly Wiggly'];
@@ -348,54 +347,52 @@ const stores = ['Publix','Food Lion','Harris Teeter','Lidl','Lowe’s Foods','Al
 // Store-specific highlights (no direct cross-store match this week)
 const highlights = [
   { store:'Publix', items:[
-    { name:'Polar seltzer, 8-pk (B2G1 net, 11/27–12/2)', price:'≈$3.77' },
-    { name:'Publix applesauce, 46oz', price:'2 for $8' },
-    { name:'Publix graham crackers', price:'2 for $8' },
+    { name:'Fresh Express salad blends or kits (BOGO net)', price:'≈$2.83' },
+    { name:'Hellmann’s mayo (BOGO + digital coupon)', price:'≈$1.65' },
+    { name:'Cooked Perfect meatballs (BOGO net)', price:'$7.00' },
+    { name:'$10 off a $50 gas card w/ $75 grocery purchase (Dec 3–6)', price:'$40' },
   ]},
   { store:'Food Lion', items:[
-    { name:'Sweet potatoes, bulk or tote (thru 11/26)', price:'$0.29/lb' },
-    { name:'Whole golden pineapple (thru 11/26)', price:'$1.99' },
-    { name:'Peppers or European cucumbers (thru 11/26)', price:'$0.99 ea' },
-    { name:'Thanksgiving meal for 10, MVP (thru 11/26)', price:'under $40' },
+    { name:'This week’s ad wasn’t available from public sources — check the Food Lion app', price:'—' },
   ]},
   { store:'Harris Teeter', items:[
-    { name:'Bone-in rib roast (thru 11/26, verify)', price:'$9.99' },
-    { name:'Tail-on cooked shrimp (thru 11/26, verify)', price:'$9.99' },
+    { name:'This week’s ad wasn’t available from public sources — check harristeeter.com', price:'—' },
   ]},
   { store:'Lidl', items:[
-    { name:'Thanksgiving basket for 10 (Lidl Plus, last day 11/25)', price:'≈$34–36' },
-    { name:'New ad 11/27–12/1 — check the Lidl Plus app', price:'—' },
+    { name:'Boneless skinless chicken breast, family size (Lidl Plus)', price:'$2.49/lb' },
+    { name:'Grass-fed ribeye steak, 10oz (Lidl Plus)', price:'$6.79' },
   ]},
   { store:'Lowe’s Foods', items:[
-    { name:'Frozen turkey (thru 11/26, verify)', price:'$0.27/lb' },
+    { name:'Fuel rewards 5¢–20¢/gal on select products (thru Dec 29)', price:'—' },
+    { name:'Weekly ad not available from public sources — check shop.lowesfoods.com', price:'—' },
   ]},
   { store:'Aldi', items:[
-    { name:'Ground beef & pork blend, 16oz', price:'$4.29' },
-    { name:'Mini meatballs, 32oz', price:'$6.99' },
-    { name:'Baby peeled carrots (preview)', price:'$0.89' },
+    { name:'Perdue chicken drumsticks, value pack', price:'$0.79/lb' },
+    { name:'Smithfield boneless pork shoulder butt roast', price:'$1.59/lb' },
+    { name:'73/27 ground beef chub, 5lb', price:'$13.95' },
+    { name:'Buffalo party-pack chicken wings, 40oz', price:'$4.99' },
   ]},
   { store:'Piggly Wiggly', items:[
-    { name:'Arizona tea (thru 11/26)', price:'2 for $6' },
-    { name:'Dole fruit or Carnation evaporated milk (thru 11/26)', price:'2 for $4' },
+    { name:'This week’s ad wasn’t available from public sources — Moncks Corner store: (843) 761-8610', price:'—' },
   ]},
 ];
 
 const bogoHighlights = [
-  { store:'Publix', items:['Polar seltzer, 8-pk — Buy 2 Get 1 $5.65','7UP 12-pk — Buy 2 Get 2 $11.55'] },
-  { store:'Food Lion', items:['New post-Thanksgiving BOGO list wasn’t available from public sources'] },
-  { store:'Harris Teeter', items:['New post-Thanksgiving BOGO list wasn’t available from public sources'] },
-  { store:'Lowe’s Foods', items:['New post-Thanksgiving BOGO list wasn’t available from public sources'] },
-  { store:'Lidl', items:['Coca-Cola 12-pk — $5 each when you buy 3 (Lidl Plus, thru 11/25)'] },
+  { store:'Publix', items:['Just Bare chicken breast fillets or tenderloins — BOGO $8.79','Fresh Express salad blends/kits — BOGO $5.65','Cooked Perfect meatballs — BOGO $13.99','Perdue Short Cuts chicken — BOGO $8.25','Texas Meat Co. marinated chicken — BOGO $10.29','Tyson chicken nuggets — BOGO','Hellmann’s mayonnaise — BOGO $7.29'] },
+  { store:'Food Lion', items:['This week’s BOGO list wasn’t available from public sources'] },
+  { store:'Harris Teeter', items:['This week’s BOGO list wasn’t available from public sources'] },
+  { store:'Lowe’s Foods', items:['This week’s BOGO list wasn’t available from public sources'] },
+  { store:'Lidl', items:['No BOGO deals confirmed — Lidl Plus app prices instead'] },
   { store:'Aldi', items:['No BOGO-style promotions — Aldi runs everyday-low-price instead'] },
-  { store:'Piggly Wiggly', items:['Fresh cranberries — BOGO (thru 11/26)','California celery — BOGO (thru 11/26)','Powerade — Buy 3 Get 3 free (thru 11/26)'] },
+  { store:'Piggly Wiggly', items:['This week’s ad wasn’t available from public sources'] },
 ];
 
 // Seasonal / monthly (curated separately from the weekly ad cycle)
 const seasonal = [
-  { title:'Last call for Thanksgiving', text:'Lidl and Aldi dinner-for-10 deals end Wed 11/25; Food Lion’s runs through Thanksgiving Day. Many stores (including Lidl) close on Thanksgiving.' },
-  { title:'Leftover makeovers', text:'Turn leftover turkey into soups, casseroles and sandwiches — pair with cheap carrots, celery and rolls.' },
-  { title:'Christmas dinner preview', text:'Rib roasts and shrimp are already showing up on sale — watch December ads for the best holiday-roast prices.' },
+  { title:'Freezer-stocking week', text:'Drumsticks at $0.79/lb and pork butt at $1.59/lb (Aldi) are some of the lowest meat prices this season — buy extra and freeze for December.' },
   { title:'December baking season', text:'Flour, sugar, butter and chocolate chips go on sale through December — stock up for cookie season.' },
+  { title:'Christmas dinner prep', text:'Rib roasts, hams and shrimp usually hit their lowest prices the two weeks before Christmas — watch the ads.' },
+  { title:'Gas-card stacking', text:'Grocery gas-card deals (like Publix $10 off $50 with $75 spend) are an easy 20% off fuel during holiday travel.' },
 ];
 
 // ============ RENDER ============
