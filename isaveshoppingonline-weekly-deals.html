@@ -273,7 +273,7 @@
   <p class="eyebrow">iSave Shopping · Frugal Living</p>
   <h1>This Week's <em>Best Grocery Buys</em></h1>
   <p class="sub">A store-by-store comparison of the best protein, produce, beverage &amp; BOGO prices this week — so you know exactly where to shop before you go.</p>
-  <div class="updated-pill">📅 Deals valid <strong id="dateRange">Dec 9 – 15, 2026</strong> · Updated weekly</div>
+  <div class="updated-pill">📅 Deals valid <strong id="dateRange">Dec 16 – 22, 2026</strong> · Updated weekly</div>
 </header>
 
 <div class="search-wrap">
@@ -331,7 +331,7 @@
 </main>
 
 <footer>
-  <p>Deals for the ad week of Dec 9 – 15, 2026 (Publix: Dec 10 – 16 in some areas), compiled from <a href="https://www.iheartpublix.com/2026/12/publix-ad-coupons-week-of-12-10-to-12-16-12-9-to-12-15-for-some/" target="_blank" rel="noopener">iHeartPublix</a>, <a href="https://www.aldireviewer.com/this-week-at-aldi-the-aldi-weekly-ad-for-december-9-2026/" target="_blank" rel="noopener">Aldi Reviewer</a>, and <a href="https://www.lidl.com/c/aw50-fresh-deals/a10108508" target="_blank" rel="noopener">Lidl Fresh Deals</a>. Food Lion prices, plus Harris Teeter, Lowe’s Foods, and Piggly Wiggly weekly ads, weren’t available through public sources at press time. Prices and availability vary by location — always confirm at your local store.</p>
+  <p>Deals for the ad week of Dec 16 – 22, 2026 (Publix: through Dec 24; Publix is closed Christmas Day), compiled from <a href="https://www.iheartpublix.com/2026/12/publix-ad-coupons-week-of-12-17-to-12-24-12-16-to-12-24-for-some/" target="_blank" rel="noopener">iHeartPublix</a>, <a href="https://www.southernsavers.com/publix-ad-12-16-12-24-or-12-17-12-24/" target="_blank" rel="noopener">Southern Savers</a>, and <a href="https://www.lidl.com/c/aw51-fresh-deals/a10108981" target="_blank" rel="noopener">Lidl Fresh Deals</a>. Aldi, Food Lion, Harris Teeter, Lowe’s Foods, and Piggly Wiggly weekly ads weren’t available through public sources at press time. Prices and availability vary by location — always confirm at your local store.</p>
   <p>&copy; 2026 iSave Shopping · <a href="index.html">Home</a> · <a href="isaveshoppingonline-52-ways-to-save.html">52 Ways to Save</a> · <a href="isaveshoppingonline-savings-websites.html">Popular Savings Websites</a> · <a href="isaveshoppingonline-seasonal-calendar.html">Seasonal Deal Calendar</a></p>
 </footer>
 
@@ -339,8 +339,8 @@
 // ============ DATA ============
 // Cross-store comparison: items on sale at 2+ stores this week
 const winners = [
-  { item:'Boneless skinless chicken breast', cat:'protein', prices:{ 'Publix':'GreenWise BOGO $7.69/lb (net ≈$3.85/lb)', 'Aldi':'Tyson $1.69/lb' }, winner:['Aldi'] },
-  { item:'Chicken thighs', cat:'protein', prices:{ 'Publix':'GreenWise bone-in BOGO $3.39–$3.89/lb (net ≈$1.70–$1.95/lb)', 'Aldi':'Boneless skinless $2.29/lb' }, winner:['Publix'] },
+  { item:'Holiday ham', cat:'protein', prices:{ 'Publix':'Semi-boneless half or whole $1.59/lb', 'Lidl':'Dulano spiral sliced half ham $1.49/lb (Lidl Plus)' }, winner:['Lidl'] },
+  { item:'Turkey', cat:'protein', prices:{ 'Publix':'Young turkey breast BOGO $4.59/lb (net ≈$2.29/lb)', 'Lidl':'Whole frozen young turkey $0.99/lb (Lidl Plus)' }, winner:['Lidl'] },
 ];
 
 const stores = ['Publix','Food Lion','Harris Teeter','Lidl','Lowe’s Foods','Aldi','Piggly Wiggly'];
@@ -348,32 +348,27 @@ const stores = ['Publix','Food Lion','Harris Teeter','Lidl','Lowe’s Foods','Al
 // Store-specific highlights (no direct cross-store match this week)
 const highlights = [
   { store:'Publix', items:[
-    { name:'Coca-Cola 2-liter (buy 2 get 2 free, net)', price:'≈$2.00' },
-    { name:'Coca-Cola 6pk 16.9oz bottles (BOGO net)', price:'≈$4.50' },
-    { name:'Eckrich kielbasa or smoked sausage (BOGO net)', price:'≈$3.00' },
-    { name:'Gary’s Quick Steak sirloin 10.8oz (BOGO net)', price:'≈$4.50' },
+    { name:'Pepsi multipacks (buy 2 get 2 free, net, before $3/4 coupon)', price:'≈$5.25' },
+    { name:'Coca-Cola 12pk cans (buy 2 get 2 free, net)', price:'≈$5.80' },
+    { name:'Butterball ground turkey (BOGO net)', price:'≈$3.55' },
+    { name:'$3.50 off ham or whole turkey w/ Gold Peak 59oz tea (digital coupon)', price:'-$3.50' },
   ]},
   { store:'Food Lion', items:[
-    { name:'Preview lists chuck roast, portion & spiral ham, baby back ribs, blueberries, Honeycrisp apples — prices not verified, check the Food Lion app', price:'—' },
+    { name:'This week’s ad wasn’t available from public sources — check the Food Lion app', price:'—' },
   ]},
   { store:'Harris Teeter', items:[
     { name:'This week’s ad wasn’t available from public sources — check harristeeter.com', price:'—' },
   ]},
   { store:'Lidl', items:[
-    { name:'Bone-in ham portion (Lidl Plus)', price:'$1.29/lb' },
-    { name:'Boneless center-cut pork loin chops (Lidl Plus)', price:'$3.49/lb' },
-    { name:'Skin-on Chilean salmon fillet (Lidl Plus)', price:'$7.99/lb' },
-    { name:'King’s Hawaiian sweet rolls, when you buy 2 (Lidl Plus)', price:'$3.50 ea' },
+    { name:'Shady Brook Farms frozen whole young turkey (Lidl Plus)', price:'$0.99/lb' },
+    { name:'Dulano spiral sliced half ham (Lidl Plus)', price:'$1.49/lb' },
   ]},
   { store:'Lowe’s Foods', items:[
     { name:'Fuel rewards 5¢–20¢/gal on select products (thru Dec 29)', price:'—' },
     { name:'Weekly ad not available from public sources — check shop.lowesfoods.com', price:'—' },
   ]},
   { store:'Aldi', items:[
-    { name:'Chicken tenderloins, family pack (~3.5lb)', price:'$1.49/lb' },
-    { name:'Tyson fresh boneless chicken breast', price:'$1.69/lb' },
-    { name:'One Fine Chicken boneless skinless thighs', price:'$2.29/lb' },
-    { name:'Specially Selected USDA Choice beef tenderloin', price:'$12.99/lb' },
+    { name:'This week’s ad wasn’t available from public sources — check the Aldi app', price:'—' },
   ]},
   { store:'Piggly Wiggly', items:[
     { name:'This week’s ad wasn’t available from public sources — Moncks Corner store: (843) 761-8610', price:'—' },
@@ -381,21 +376,21 @@ const highlights = [
 ];
 
 const bogoHighlights = [
-  { store:'Publix', items:['GreenWise boneless chicken breast — BOGO $7.69/lb','GreenWise drumsticks or bone-in thighs — BOGO $3.39–$3.89/lb','Eckrich kielbasa — BOGO $5.99','Coca-Cola 6pk 16.9oz — BOGO $8.99','Miami Beef patties — BOGO $11.99–$12.99','Armour meatballs, Publix hummus & guacamole, Ben & Jerry’s bars, Pillsbury, Lavazza coffee, M&M’s — BOGO'] },
+  { store:'Publix', items:['Publix young turkey breast — BOGO $4.59/lb','Butterball ground turkey — BOGO $7.09','Sabra hummus — BOGO $5.99','Tropical avocados — BOGO','Tillamook cream cheese spread, Rosina meatballs, Herdez entrees, Nature Valley bars — BOGO','Pillsbury biscuits & cookie dough — BOGO','Poinsettias — BOGO'] },
   { store:'Food Lion', items:['This week’s BOGO list wasn’t available from public sources'] },
   { store:'Harris Teeter', items:['This week’s BOGO list wasn’t available from public sources'] },
   { store:'Lowe’s Foods', items:['This week’s BOGO list wasn’t available from public sources'] },
-  { store:'Lidl', items:['No BOGO deals confirmed — King’s Hawaiian rolls $3.50 ea when you buy 2 (Lidl Plus)'] },
+  { store:'Lidl', items:['No BOGO deals confirmed — Lidl Plus app prices instead'] },
   { store:'Aldi', items:['No BOGO-style promotions — Aldi runs everyday-low-price instead'] },
   { store:'Piggly Wiggly', items:['This week’s ad wasn’t available from public sources'] },
 ];
 
 // Seasonal / monthly (curated separately from the weekly ad cycle)
 const seasonal = [
-  { title:'Holiday ham week', text:'Bone-in ham at $1.29/lb (Lidl Plus) is the cheapest holiday-ham price we found — buy now and freeze for Christmas dinner.' },
-  { title:'Chicken under $1.70/lb', text:'Aldi has tenderloins at $1.49/lb and Tyson breast at $1.69/lb — about half the Publix BOGO price.' },
-  { title:'Party drinks', text:'Publix Coke 2-liters are buy 2 get 2 free (≈$2 each) — stock up for holiday gatherings.' },
-  { title:'Christmas-week prep', text:'Next week is Christmas week — check store holiday hours and grab roasts, rolls and baking staples early.' },
+  { title:'Christmas dinner centerpiece', text:'Whole turkey at $0.99/lb and spiral half ham at $1.49/lb (Lidl Plus) are the cheapest holiday proteins we found this week.' },
+  { title:'Shop before Christmas Eve', text:'The Publix ad runs through Thu 12/24, and Publix stores are closed Christmas Day — check every store’s holiday hours.' },
+  { title:'Party drinks', text:'Publix Pepsi and Coke multipacks are buy 2 get 2 free — stock up for holiday gatherings.' },
+  { title:'New Year’s Day prep', text:'Black-eyed peas, collards and ham hocks for New Year’s Day usually go on sale next week — watch the post-Christmas ads.' },
 ];
 
 // ============ RENDER ============
