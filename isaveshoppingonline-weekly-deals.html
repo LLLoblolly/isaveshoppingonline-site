@@ -273,7 +273,7 @@
   <p class="eyebrow">iSave Shopping · Frugal Living</p>
   <h1>This Week's <em>Best Grocery Buys</em></h1>
   <p class="sub">A store-by-store comparison of the best protein, produce, beverage &amp; BOGO prices this week — so you know exactly where to shop before you go.</p>
-  <div class="updated-pill">📅 Deals valid <strong id="dateRange">Dec 16 – 22, 2026</strong> · Updated weekly</div>
+  <div class="updated-pill">📅 Deals valid <strong id="dateRange">Dec 23 – 29, 2026</strong> · Updated weekly</div>
 </header>
 
 <div class="search-wrap">
@@ -331,27 +331,22 @@
 </main>
 
 <footer>
-  <p>Deals for the ad week of Dec 16 – 22, 2026 (Publix: through Dec 24; Publix is closed Christmas Day), compiled from <a href="https://www.iheartpublix.com/2026/12/publix-ad-coupons-week-of-12-17-to-12-24-12-16-to-12-24-for-some/" target="_blank" rel="noopener">iHeartPublix</a>, <a href="https://www.southernsavers.com/publix-ad-12-16-12-24-or-12-17-12-24/" target="_blank" rel="noopener">Southern Savers</a>, and <a href="https://www.lidl.com/c/aw51-fresh-deals/a10108981" target="_blank" rel="noopener">Lidl Fresh Deals</a>. Aldi, Food Lion, Harris Teeter, Lowe’s Foods, and Piggly Wiggly weekly ads weren’t available through public sources at press time. Prices and availability vary by location — always confirm at your local store.</p>
+  <p>Deals for the ad week of Dec 23 – 29, 2026 (Publix: new ad Dec 26 – Jan 1; Publix is closed Christmas Day), compiled from <a href="https://www.iheartpublix.com/2026/12/publix-ad-coupons-week-of-12-26-to-1-1-3/" target="_blank" rel="noopener">iHeartPublix</a>, <a href="https://www.aldireviewer.com/this-week-at-aldi-the-aldi-weekly-ad-for-december-23-2026/" target="_blank" rel="noopener">Aldi Reviewer</a>, and Lidl’s <a href="https://www.lidl.com/c/aw52-holiday/a10109531" target="_blank" rel="noopener">Holiday</a> and <a href="https://www.lidl.com/c/lidl-plus-cash-back/s10104755" target="_blank" rel="noopener">Lidl Plus</a> pages. Food Lion, Harris Teeter, Lowe’s Foods, and Piggly Wiggly weekly ads weren’t available through public sources at press time. Prices and availability vary by location — always confirm at your local store.</p>
   <p>&copy; 2026 iSave Shopping · <a href="index.html">Home</a> · <a href="isaveshoppingonline-52-ways-to-save.html">52 Ways to Save</a> · <a href="isaveshoppingonline-savings-websites.html">Popular Savings Websites</a> · <a href="isaveshoppingonline-seasonal-calendar.html">Seasonal Deal Calendar</a></p>
 </footer>
 
 <script>
 // ============ DATA ============
 // Cross-store comparison: items on sale at 2+ stores this week
-const winners = [
-  { item:'Holiday ham', cat:'protein', prices:{ 'Publix':'Semi-boneless half or whole $1.59/lb', 'Lidl':'Dulano spiral sliced half ham $1.49/lb (Lidl Plus)' }, winner:['Lidl'] },
-  { item:'Turkey', cat:'protein', prices:{ 'Publix':'Young turkey breast BOGO $4.59/lb (net ≈$2.29/lb)', 'Lidl':'Whole frozen young turkey $0.99/lb (Lidl Plus)' }, winner:['Lidl'] },
-];
+const winners = [];
 
 const stores = ['Publix','Food Lion','Harris Teeter','Lidl','Lowe’s Foods','Aldi','Piggly Wiggly'];
 
 // Store-specific highlights (no direct cross-store match this week)
 const highlights = [
   { store:'Publix', items:[
-    { name:'Pepsi multipacks (buy 2 get 2 free, net, before $3/4 coupon)', price:'≈$5.25' },
-    { name:'Coca-Cola 12pk cans (buy 2 get 2 free, net)', price:'≈$5.80' },
-    { name:'Butterball ground turkey (BOGO net)', price:'≈$3.55' },
-    { name:'$3.50 off ham or whole turkey w/ Gold Peak 59oz tea (digital coupon)', price:'-$3.50' },
+    { name:'Marzetti veggie dip, ranch or dill 12oz (BOGO net, from 12/26)', price:'≈$2.50' },
+    { name:'New ad runs Sat 12/26 – Fri 1/1 · closed Christmas Day', price:'—' },
   ]},
   { store:'Food Lion', items:[
     { name:'This week’s ad wasn’t available from public sources — check the Food Lion app', price:'—' },
@@ -360,15 +355,18 @@ const highlights = [
     { name:'This week’s ad wasn’t available from public sources — check harristeeter.com', price:'—' },
   ]},
   { store:'Lidl', items:[
-    { name:'Shady Brook Farms frozen whole young turkey (Lidl Plus)', price:'$0.99/lb' },
-    { name:'Dulano spiral sliced half ham (Lidl Plus)', price:'$1.49/lb' },
+    { name:'Lidl Plus Holiday Bonus — digital coupon (Dec 23–31)', price:'$5 off $50' },
+    { name:'Cara Cara oranges, 3lb (Lidl Plus)', price:'$2.99' },
+    { name:'Atlantic salmon (Lidl Plus)', price:'$7.69/lb' },
+    { name:'Preferred Selection sparkling mineral water (Lidl Plus)', price:'$1.49' },
   ]},
   { store:'Lowe’s Foods', items:[
     { name:'Fuel rewards 5¢–20¢/gal on select products (thru Dec 29)', price:'—' },
     { name:'Weekly ad not available from public sources — check shop.lowesfoods.com', price:'—' },
   ]},
   { store:'Aldi', items:[
-    { name:'This week’s ad wasn’t available from public sources — check the Aldi app', price:'—' },
+    { name:'Premium Angus meatballs, 32oz', price:'$10.99' },
+    { name:'Bone-in beef short ribs', price:'See store' },
   ]},
   { store:'Piggly Wiggly', items:[
     { name:'This week’s ad wasn’t available from public sources — Moncks Corner store: (843) 761-8610', price:'—' },
@@ -376,21 +374,21 @@ const highlights = [
 ];
 
 const bogoHighlights = [
-  { store:'Publix', items:['Publix young turkey breast — BOGO $4.59/lb','Butterball ground turkey — BOGO $7.09','Sabra hummus — BOGO $5.99','Tropical avocados — BOGO','Tillamook cream cheese spread, Rosina meatballs, Herdez entrees, Nature Valley bars — BOGO','Pillsbury biscuits & cookie dough — BOGO','Poinsettias — BOGO'] },
+  { store:'Publix', items:['Marzetti veggie dip 12oz — BOGO $4.99','Shelled black-eyed peas — BOGO','Sabra hummus — BOGO','Panera salad dressing — BOGO','Perdue chicken strips — BOGO','Publix pepperoni or salami — BOGO','Gorton’s shrimp or fish sticks — BOGO','Arizona Tea — BOGO'] },
   { store:'Food Lion', items:['This week’s BOGO list wasn’t available from public sources'] },
   { store:'Harris Teeter', items:['This week’s BOGO list wasn’t available from public sources'] },
   { store:'Lowe’s Foods', items:['This week’s BOGO list wasn’t available from public sources'] },
-  { store:'Lidl', items:['No BOGO deals confirmed — Lidl Plus app prices instead'] },
+  { store:'Lidl', items:['No BOGO deals confirmed — Lidl Plus $5 off $50 Holiday Bonus instead'] },
   { store:'Aldi', items:['No BOGO-style promotions — Aldi runs everyday-low-price instead'] },
   { store:'Piggly Wiggly', items:['This week’s ad wasn’t available from public sources'] },
 ];
 
 // Seasonal / monthly (curated separately from the weekly ad cycle)
 const seasonal = [
-  { title:'Christmas dinner centerpiece', text:'Whole turkey at $0.99/lb and spiral half ham at $1.49/lb (Lidl Plus) are the cheapest holiday proteins we found this week.' },
-  { title:'Shop before Christmas Eve', text:'The Publix ad runs through Thu 12/24, and Publix stores are closed Christmas Day — check every store’s holiday hours.' },
-  { title:'Party drinks', text:'Publix Pepsi and Coke multipacks are buy 2 get 2 free — stock up for holiday gatherings.' },
-  { title:'New Year’s Day prep', text:'Black-eyed peas, collards and ham hocks for New Year’s Day usually go on sale next week — watch the post-Christmas ads.' },
+  { title:'Hoppin’ John for New Year’s', text:'Save the Christmas ham bone — with Publix BOGO black-eyed peas it makes Hoppin’ John for New Year’s Day luck.' },
+  { title:'Lidl Plus Holiday Bonus', text:'$5 off a $50 purchase with the Lidl Plus app, Dec 23–31 — plan one big stock-up trip.' },
+  { title:'Leftover makeover week', text:'A light ad week is the time to use up holiday leftovers — ham soup, turkey casserole, breakfast bakes.' },
+  { title:'January reset', text:'Early January ads usually push pantry staples and “healthy start” produce — a good time to set a new grocery budget.' },
 ];
 
 // ============ RENDER ============
@@ -405,6 +403,7 @@ function fmtPrices(entry){
 
 function renderWinners(){
   const tbody = document.getElementById('winnersBody');
+  if (winners.length === 0) { tbody.innerHTML = `<tr data-search=""><td colspan="${stores.length + 2}" style="text-align:center;padding:1rem;">No single item was confirmed on sale at two or more stores this week — see the store highlights below.</td></tr>`; return; }
   tbody.innerHTML = winners.map(w => `
     <tr data-search="${w.item.toLowerCase()}">
       <td><span class="item-name">${w.item}</span><span class="item-cat ${w.cat}">${w.cat}</span></td>
