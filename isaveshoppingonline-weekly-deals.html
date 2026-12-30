@@ -273,7 +273,7 @@
   <p class="eyebrow">iSave Shopping · Frugal Living</p>
   <h1>This Week's <em>Best Grocery Buys</em></h1>
   <p class="sub">A store-by-store comparison of the best protein, produce, beverage &amp; BOGO prices this week — so you know exactly where to shop before you go.</p>
-  <div class="updated-pill">📅 Deals valid <strong id="dateRange">Dec 23 – 29, 2026</strong> · Updated weekly</div>
+  <div class="updated-pill">📅 Deals valid <strong id="dateRange">Dec 30, 2026 – Jan 5, 2027</strong> · Updated weekly</div>
 </header>
 
 <div class="search-wrap">
@@ -331,42 +331,47 @@
 </main>
 
 <footer>
-  <p>Deals for the ad week of Dec 23 – 29, 2026 (Publix: new ad Dec 26 – Jan 1; Publix is closed Christmas Day), compiled from <a href="https://www.iheartpublix.com/2026/12/publix-ad-coupons-week-of-12-26-to-1-1-3/" target="_blank" rel="noopener">iHeartPublix</a>, <a href="https://www.aldireviewer.com/this-week-at-aldi-the-aldi-weekly-ad-for-december-23-2026/" target="_blank" rel="noopener">Aldi Reviewer</a>, and Lidl’s <a href="https://www.lidl.com/c/aw52-holiday/a10109531" target="_blank" rel="noopener">Holiday</a> and <a href="https://www.lidl.com/c/lidl-plus-cash-back/s10104755" target="_blank" rel="noopener">Lidl Plus</a> pages. Food Lion, Harris Teeter, Lowe’s Foods, and Piggly Wiggly weekly ads weren’t available through public sources at press time. Prices and availability vary by location — always confirm at your local store.</p>
+  <p>Deals for the ad week of Dec 30, 2026 – Jan 5, 2027 (Publix: current ad through Jan 1), compiled from <a href="https://aldireviewer.com/this-week-at-aldi-the-aldi-weekly-ad-for-december-30-2026" target="_blank" rel="noopener">Aldi Reviewer</a>, <a href="https://www.lidl.com/c/aw53-fresh-deals/a10109992" target="_blank" rel="noopener">Lidl Fresh Deals</a>, <a href="https://www.lidlweekly.com/us/next-week" target="_blank" rel="noopener">Lidl Weekly</a>, <a href="https://www.iheartpublix.com/2026/12/publix-ad-coupons-week-of-12-26-to-1-1-3/" target="_blank" rel="noopener">iHeartPublix</a>, and <a href="https://www.griceconnect.com/spotlight/tods-deals-of-the-week-includes-last-minute-christmas-and-new-years-savings-13168503" target="_blank" rel="noopener">Grice Connect</a>. Harris Teeter, Lowe’s Foods, and Piggly Wiggly weekly ads weren’t available through public sources at press time. Prices and availability vary by location — always confirm at your local store.</p>
   <p>&copy; 2026 iSave Shopping · <a href="index.html">Home</a> · <a href="isaveshoppingonline-52-ways-to-save.html">52 Ways to Save</a> · <a href="isaveshoppingonline-savings-websites.html">Popular Savings Websites</a> · <a href="isaveshoppingonline-seasonal-calendar.html">Seasonal Deal Calendar</a></p>
 </footer>
 
 <script>
 // ============ DATA ============
 // Cross-store comparison: items on sale at 2+ stores this week
-const winners = [];
+const winners = [
+  { item:'Chicken wings', cat:'protein', prices:{ 'Lidl':'Party wings $2.99/lb (Lidl Plus)', 'Aldi':'Buffalo party pack 40oz $4.99 (≈$2.00/lb)' }, winner:['Aldi'] },
+];
 
 const stores = ['Publix','Food Lion','Harris Teeter','Lidl','Lowe’s Foods','Aldi','Piggly Wiggly'];
 
 // Store-specific highlights (no direct cross-store match this week)
 const highlights = [
   { store:'Publix', items:[
-    { name:'Marzetti veggie dip, ranch or dill 12oz (BOGO net, from 12/26)', price:'≈$2.50' },
-    { name:'New ad runs Sat 12/26 – Fri 1/1 · closed Christmas Day', price:'—' },
+    { name:'Marzetti veggie dip 12oz (BOGO net, thru 1/1)', price:'≈$2.50' },
+    { name:'Shelled black-eyed peas — BOGO thru 1/1 (price not listed)', price:'BOGO' },
+    { name:'Next weekly ad not yet posted — check the Publix app after 1/1', price:'—' },
   ]},
   { store:'Food Lion', items:[
-    { name:'This week’s ad wasn’t available from public sources — check the Food Lion app', price:'—' },
+    { name:'Collard greens (recent roundup — may be last week’s ad, verify in app)', price:'$0.99/bunch' },
+    { name:'Food Lion black-eyed peas, 1lb bag (same caveat)', price:'$1.79' },
   ]},
   { store:'Harris Teeter', items:[
     { name:'This week’s ad wasn’t available from public sources — check harristeeter.com', price:'—' },
   ]},
   { store:'Lidl', items:[
-    { name:'Lidl Plus Holiday Bonus — digital coupon (Dec 23–31)', price:'$5 off $50' },
-    { name:'Cara Cara oranges, 3lb (Lidl Plus)', price:'$2.99' },
-    { name:'Atlantic salmon (Lidl Plus)', price:'$7.69/lb' },
-    { name:'Preferred Selection sparkling mineral water (Lidl Plus)', price:'$1.49' },
+    { name:'Pork tenderloin (Lidl Plus)', price:'$2.49/lb' },
+    { name:'Strawberries, 1lb (Lidl Plus)', price:'$3.49' },
+    { name:'Grass-fed sirloin steak, 8oz (Lidl Plus)', price:'$5.99' },
+    { name:'Lidl Plus Holiday Bonus — ends Dec 31', price:'$5 off $50' },
   ]},
   { store:'Lowe’s Foods', items:[
-    { name:'Fuel rewards 5¢–20¢/gal on select products (thru Dec 29)', price:'—' },
     { name:'Weekly ad not available from public sources — check shop.lowesfoods.com', price:'—' },
   ]},
   { store:'Aldi', items:[
-    { name:'Premium Angus meatballs, 32oz', price:'$10.99' },
-    { name:'Bone-in beef short ribs', price:'See store' },
+    { name:'Perdue chicken drumsticks, value pack', price:'$0.79/lb' },
+    { name:'One Fine Chicken boneless skinless thighs', price:'$2.29/lb' },
+    { name:'One Fine Chicken thin-sliced breasts', price:'$2.99/lb' },
+    { name:'Seasoned beef brisket', price:'$6.99/lb' },
   ]},
   { store:'Piggly Wiggly', items:[
     { name:'This week’s ad wasn’t available from public sources — Moncks Corner store: (843) 761-8610', price:'—' },
@@ -374,21 +379,21 @@ const highlights = [
 ];
 
 const bogoHighlights = [
-  { store:'Publix', items:['Marzetti veggie dip 12oz — BOGO $4.99','Shelled black-eyed peas — BOGO','Sabra hummus — BOGO','Panera salad dressing — BOGO','Perdue chicken strips — BOGO','Publix pepperoni or salami — BOGO','Gorton’s shrimp or fish sticks — BOGO','Arizona Tea — BOGO'] },
+  { store:'Publix', items:['Thru Fri 1/1: Marzetti veggie dip — BOGO $4.99','Shelled black-eyed peas — BOGO','Sabra hummus — BOGO','Perdue chicken strips — BOGO','Publix pepperoni or salami — BOGO','Gorton’s shrimp or fish sticks — BOGO','Arizona Tea — BOGO'] },
   { store:'Food Lion', items:['This week’s BOGO list wasn’t available from public sources'] },
   { store:'Harris Teeter', items:['This week’s BOGO list wasn’t available from public sources'] },
   { store:'Lowe’s Foods', items:['This week’s BOGO list wasn’t available from public sources'] },
-  { store:'Lidl', items:['No BOGO deals confirmed — Lidl Plus $5 off $50 Holiday Bonus instead'] },
+  { store:'Lidl', items:['No BOGO deals confirmed — Lidl Plus app prices instead'] },
   { store:'Aldi', items:['No BOGO-style promotions — Aldi runs everyday-low-price instead'] },
   { store:'Piggly Wiggly', items:['This week’s ad wasn’t available from public sources'] },
 ];
 
 // Seasonal / monthly (curated separately from the weekly ad cycle)
 const seasonal = [
-  { title:'Hoppin’ John for New Year’s', text:'Save the Christmas ham bone — with Publix BOGO black-eyed peas it makes Hoppin’ John for New Year’s Day luck.' },
-  { title:'Lidl Plus Holiday Bonus', text:'$5 off a $50 purchase with the Lidl Plus app, Dec 23–31 — plan one big stock-up trip.' },
-  { title:'Leftover makeover week', text:'A light ad week is the time to use up holiday leftovers — ham soup, turkey casserole, breakfast bakes.' },
-  { title:'January reset', text:'Early January ads usually push pantry staples and “healthy start” produce — a good time to set a new grocery budget.' },
+  { title:'New Year’s Day plate', text:'Black-eyed peas for luck (Publix BOGO thru 1/1), collards for money — check Food Lion for 99¢ greens.' },
+  { title:'Last call: Lidl bonus', text:'The Lidl Plus $5 off $50 Holiday Bonus ends Dec 31 — combine it with $2.49/lb pork tenderloin and $3.49 strawberries.' },
+  { title:'Freezer restock', text:'Aldi drumsticks are back to $0.79/lb — restock the freezer after the holidays.' },
+  { title:'January budget reset', text:'Set your 2027 grocery budget now — January ads lean on pantry staples and “healthy start” produce.' },
 ];
 
 // ============ RENDER ============
